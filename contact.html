@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carolyn Wilkinson Music</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@200;300;400;700;900&family=Roboto+Slab:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="other-pages">
+    <div id="wrapper">
+        <header>
+            
+            <nav class="top-nav">
+                <img id="logo" src="img/logo_white.png" alt="Carolyn Wilkinson Music Logo">
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="music.html">MUSIC</a></li>
+                    <li><a href="tuition.html">TUITION</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </nav>
+            
+           
+        </header>
+
+        <main id="contact-main">
+            
+                <h1>CONTACT</h1>
+                <p>Please fill in the form below to book performances, enquire about tuition or to receive further information. We will endeavour to reply as soon as possible.</p>
+
+                <form action="#" method="post" id="contactForm">
+                    <fieldset><legend>GET IN TOUCH</legend>
+                        <p>Please provide the information fields below and we will be in touch as soon as possible.</p>
+                        <label for="firstName">First Name:</label>
+                        <input type="text" id="firstName" name="firstName" required>
+                        <label for="lastName">Last Name:</label>
+                        <input type="text" id="lastName" name="lastName" required>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                        <label for="phone">Phone Number:
+                            <input type="text" name="phone" id="phone" required>
+                            <span class="tooltip">Please enter your phone number in the format XXXX XXX XXX or XXXX XXXX</span>
+                        </label>
+                        <label for="enquiry-option">What would you like to book?</label>
+                        <select name="enquiry-option" id="enquiry-option" required>
+                            <option value="">Select an option</option>
+                            <option value="solo">Solo Performance</option>
+                            <option value="duo">Duo Performance</option>
+                            <option value="band">Band Performance</option>
+                            <option value="tuition">Music Tuition</option>
+                        </select>
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message" required></textarea>
+                        <label for="terms">
+                            <input type="checkbox" id="terms" name="terms" required>
+                            
+                            I agree to the terms and conditions.
+                        </label>
+                        <input type="submit" value="Send" id="submit">
+                    </fieldset>
+
+                </form>
+                <script src="js/utilities.js"></script>
+                <script src="js/errorMessages.js"></script>
+	            <script src="js/confirmationMessages.js"></script>
+                <script src="js/register.js"></script>
+
+        </main>
+
+        <footer>
+            <nav>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="music.html">MUSIC</a></li>
+                    <li><a href="tuition.html">TUITION</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </nav>
+            <ul class="footer-socials">
+                <li><a href="https://www.instagram.com/carolynthomasmusic/"><img src="img/Instagram.png" alt="Instagram Logo"></a></li>
+                <li><a href="https://www.facebook.com/carolynthomasmusic"><img src="img/facebook.png" alt="Facebook Logo"></a></li>
+                <li><a href="https://www.youtube.com/@carolynthomas5432"><img src="img/youtube.png" alt="YouTube Logo"></a></li>
+            </ul>
+            <p>&copy; 2025 Carolyn Wilkinson Music</p>
+        </footer>
+
+       
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+</body>
+</html>

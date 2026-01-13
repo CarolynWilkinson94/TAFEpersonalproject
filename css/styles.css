@@ -1,0 +1,941 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* GENERAL STYLING */
+
+h1, h2 {
+    font-family: 'Lato', sans-serif;
+    font-weight: 300;
+    color:white;
+
+}
+
+h3, p, li, a {
+    font-family: 'Roboto Slab', serif;
+    font-weight: 400;
+}
+
+/* HOME PAGE STYLING */
+
+#home-page {
+    background-image: url('../img/background.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-attachment: fixed;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+
+}
+
+#wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+   
+}
+
+#main-home {
+    flex: 1;
+    display:flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    text-align: center;
+    
+    
+}
+
+#main-home h1 {
+    font-size: 5em;
+    margin: 50px 0 10px 0;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+   
+}
+
+#main-home h2 {
+    font-size: 4em;
+    margin: 0;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+
+}
+
+#home-nav p {
+    color: grey;
+    margin: 20px 0 0 0;
+    font-size: 0.9em;
+    text-align: right;
+    margin-right: 60px;
+}
+
+
+#home-nav {
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+    padding: 75px 0 40px 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    flex-shrink: 0;
+    
+}
+
+#home-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    gap:50px;
+    margin: 0 60px;
+    padding: 0;
+    width: auto;
+    
+    
+}
+
+#home-nav li {
+    margin: 0;
+}
+
+#home-nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    font-size: 2.5em;
+    transition: all 0.3s ease;;
+}
+
+#home-nav a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+}
+
+/* GENERAL STYLING */
+
+.other-pages {
+    background-color: #f4f4f4;
+    color: #333;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+
+}
+
+/* HEADER STYLING */
+
+.top-nav {
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.8), transparent);
+    padding: 0 0 2rem 0;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 2em 1fr 1fr 1fr 1fr 1fr 2em;
+    grid-template-rows: auto auto;
+    grid-template-areas: ". . . logo . . ." " . nav nav nav nav nav .";
+    gap: 0.5em;
+    align-items: center;
+}
+
+
+
+#logo {
+    grid-area: logo;
+    justify-self: center;
+    text-align: center;
+    line-height: 1;
+    margin: 0;
+    
+}
+
+.top-nav ul {
+    grid-area: nav;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+    flex-wrap: wrap;
+    
+}
+
+.top-nav li {
+    margin: 0;
+    
+}
+
+.top-nav a {
+    color: white;
+    text-decoration: none;
+    padding: 0.75rem 1.5rem;
+    font-family: 'Roboto Slab', serif;
+    font-weight: 400;
+    font-size: 1.5rem;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.top-nav a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+    transform: translateY(-2px);
+}
+
+
+/* FOOTER STYLING */
+
+footer {
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+    padding: 3rem 0 2rem 0;
+    width: 100%;
+    display: grid;
+    grid-template-areas: "menu social copyright";
+    gap: 1rem;
+    margin-top: auto;
+}
+
+footer nav {
+    grid-area: menu;
+    text-decoration: none;
+    line-height: 1.5rem;
+    margin-top: 1rem;
+}
+
+footer nav a:hover {
+    color: gray;
+}
+
+footer nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 1rem;
+    font-family: 'Roboto Slab', serif;
+    font-weight: 400;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+}
+
+.footer-socials {
+    grid-area: social;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    margin: 0 0 0 50px;
+    padding: 0;
+    flex-wrap: wrap;
+}
+
+.footer-socials img:hover {
+    transform: scale(1.1);
+    opacity: 0.7;
+}
+
+
+footer p {
+    grid-area: copyright;
+    color: white;
+    text-align: center;
+    margin: 50px 0 0 0;
+
+}
+
+/* ABOUT PAGE STYLING */
+
+#about-main {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-template-rows: auto auto;
+    grid-template-areas: "title title" "image text";
+    gap: 1em 5em;
+    padding: 2em;
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: start;
+}
+
+#about-main h1 {
+    grid-area: title;
+    font-size: 3em;
+    font-weight: 100;
+    color: black;
+    margin: 1em 0 1em 0;
+    justify-self: start;
+    
+}
+
+#about-main img {
+    grid-area: image;
+    height: auto;
+    width: auto;
+}
+
+#about-main p {
+    grid-area: text;
+    font-size: 1.5em;
+    line-height: 1.5em;
+    margin: 0;
+}
+
+/* MUSIC PAGE STYLING */
+
+#music-main {
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas: 
+        "title . ."
+        "paragraph paragraph paragraph"
+        "music-type-1 music-type-2 music-type-3"
+        "original-music original-music original-music";
+    gap: 2em 1.5em;
+    padding: 2em;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#music-main h1 {
+    grid-area: title;
+    font-size: 3em;
+    font-weight: 100;
+    color: black;
+    margin: 1em 0 1em 0;
+    justify-self: start;
+}
+
+#music-main > p {
+    grid-area: paragraph;
+    font-size: 1.5em;
+    line-height: 1.6;
+    margin: 0;
+}
+
+#music-type-1 {
+    grid-area: music-type-1;
+    
+}
+
+#music-type-2 {
+    grid-area: music-type-2;
+}
+
+#music-type-3 {
+    grid-area: music-type-3;
+}
+
+#music-type-1:hover::after {
+    content: "Intimate acoustic performances perfect for weddings, corporate events, and private functions. 1-3 hour sets available.";
+}
+
+#music-type-2:hover::after {
+    content: "Dynamic performances with guitar, piano, and harmonized vocals. Ideal for restaurants, wedding receptions, and festivals.";
+}
+
+#music-type-3:hover::after {
+    content: "Full band experience with complete instrumentation. Perfect for large venues, festivals, and major celebrations.";
+}
+
+
+#music-main article {
+    background-color: #3b3b3b;
+    border-radius: 8px;
+    padding: 1.5em;
+
+}
+
+#music-main article::after {
+    display:block;
+    color: white;
+    font-family: 'Roboto Slab', serif;
+    font-size: 0.9em;
+    line-height: 1.4;
+    padding: 1em;
+    margin-top: 1em;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+#music-main article:hover::after {
+    opacity: 1;
+}
+
+#music-main article h2 {
+    margin-top: 0;
+    margin-bottom: 1em;
+    font-size: 1.5em;
+    text-align: center;
+
+}
+
+#music-main article img {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+}
+
+.original-music {
+    grid-area:original-music;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: "title title" "original-music-1 original-music-2";
+    color: white;
+}
+
+.original-music h2 {
+    grid-area: title;
+    text-align: center;
+    font-size: 1.5em;
+    margin-bottom: 1.5em;
+}
+
+.original-music a {
+    background-color: white;
+    color: black;
+    text-decoration: none;
+    width: fit-content;
+    padding: 0.5em;
+    border-radius: 5px;
+
+}
+
+.original-music a:hover {
+    background-color: #3b3b3b;
+}
+
+#original-music-1 {
+    grid-area: original-music-1;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-template-areas: 
+        "image title"
+        "image list"
+        "image link";
+    gap: 1.5em;
+    align-items: start;
+
+}
+
+#original-music-1 img {
+    grid-area: image;
+
+}
+
+#original-music-1 h3 {
+    grid-area: title;
+    margin-top: 0;
+    margin-bottom: 1em;
+    font-size: 1.2em;
+
+}
+
+#original-music-1 ul {
+    grid-area: list;
+    list-style: none;
+    
+}
+
+#original-music-1 ul li {
+    margin-bottom: 0.5em;
+}
+
+
+#original-music-1 a {
+    grid-area: link;
+}
+
+#original-music-2 {
+    grid-area: original-music-2;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-template-areas: 
+        "image title"
+        "image link";
+    gap: 1.5em;
+    align-items: start;
+
+}
+
+#original-music-2 img {
+    grid-area: image;
+
+}
+
+#original-music-2 h3 {
+    grid-area: title;
+    margin-top: 0;
+    margin-bottom: 1em;
+    font-size: 1.2em;
+
+}
+
+#original-music-2 a {
+    grid-area: link;
+    margin-top: 9em;
+}
+
+/* TUITION PAGE STYLING */
+
+#tuition-main {
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-template-areas: 
+        "title title"
+        "image info"
+        "image testimonial" ;
+    gap: 2em 1.5em;
+    padding: 2em;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#tuition-main h1 {
+    grid-area: title;
+    font-size: 3em;
+    font-weight: 100;
+    color: black;
+    margin: 1em 0 1em 0;
+    justify-self: start;
+}
+
+#tuition-main h2 {
+    color: black;
+    margin-bottom: 0.5em;
+}
+
+#tuition-main img {
+    grid-area: image;
+}
+
+#tuition-info {
+    grid-area: info;
+    font-size: 1.5em;
+}
+
+#testimonial {
+    grid-area: testimonial;
+    font-size: 1.3em;
+}
+
+/* CONTACT PAGE STYLING */
+
+#contact-main {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: "title" "paragraph" "form";
+    gap: 2em 1.5em;
+    padding: 2em;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#contact-main h1 {
+    grid-area: title;
+    font-size: 3em;
+    font-weight: 100;
+    color: black;
+    margin: 1em 0 0 0;
+    justify-self: start;
+}
+
+#contact-main p{
+    grid-area: paragraph;
+
+}
+
+#contactForm {
+    grid-area: form;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #888888;
+    padding: 2em;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    
+
+}
+
+
+
+
+#contactForm legend {
+    color: white;
+    font-family: 'Lato', 'sans-serif';
+    font-size: 2em;
+    font-weight: 300;
+    padding: 0 0.5em;
+    margin-bottom: 0.5em;
+}
+
+#contactForm p {
+    color: white;
+    font-family: 'Roboto Slab', 'serif';
+    margin:0 1em 1em 1em;
+}
+
+#contactForm label {
+    display: block;
+    margin-bottom: 0.5em;
+    color: white;
+    font-family: 'Roboto Slab', 'serif';
+    padding: 0 0 0 1em;
+    
+}
+
+
+
+
+
+
+
+#contactForm select {
+    width: 95%;
+    padding: 0.7em;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background-color: #f4f4f4;
+    color: #333;
+    font-size: 1em;
+    margin-bottom: 1em;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    transition: border-color 0.2s;
+
+}
+
+#contactForm select:focus {
+    border-color: #888888;
+    outline: none;
+    background-color: #e0e0e0;
+}
+
+#contactForm option {
+    font-family: 'Roboto Slab', 'serif';
+}
+
+#contactForm input[type="text"],
+#contactForm input[type="email"],
+#contactForm input[type="submit"],
+#contactForm textarea,
+#contactForm button {
+    width: 95%;
+    padding: 1em;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 1.5em;
+    display: block;
+    font-size: 1em;
+}
+
+
+
+#contactForm input[type="checkbox"] {
+    width:auto;
+    margin-right: 0.5em;
+    accent-color: green;
+}
+
+#contactForm input[type="submit"],
+#contactForm button {
+    background-color: #444444;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+#contactForm input[type="submit"]:hover,
+#contactForm button:hover {
+    background-color: white;
+    color: #444444;
+}
+
+#submit:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#contactForm input[type="submit"]:disabled:hover {
+    background-color: initial !important;
+    color: initial !important;
+    cursor: not-allowed !important;
+}
+
+#contactForm label[for="phone"] {
+  display: block;
+  position: static;
+  padding-left: 1em;
+  margin-bottom: 0.5em;
+}
+
+#contactForm input#phone {
+  width: 98% !important; 
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  display: block !important;
+}
+
+#contactForm textarea {
+    font-family: 'Roboto Slab', 'serif';
+    font-size: 1em;
+
+}
+
+/* JAVASCRIPT STYLING */
+
+.tooltip {
+    position: fixed;
+	display: none;
+	visibility: hidden;
+	width: 20em;
+	padding: 0.5em;
+	font-weight: normal;
+	color: #FFF;
+	background-color: orange;
+	border:solid 1px white;
+    border-radius: 5px;
+} 
+
+.error {
+	color: #D92525;
+    width: 95%;
+    background-color: white;
+    border-left: 4px solid #D92525;
+    padding: 0.5em 1em;
+    margin: 0.5em 1em;
+    border-radius: 3px;
+    font-family: 'Roboto Slab', 'serif';
+    font-size: 0.95em;
+    font-weight: 300;
+}
+
+
+.confirmation {
+	color: #388e3c;
+    width: 95%;
+    background: #eaffea;
+    border-left: 4px solid #388e3c;
+    padding: 0.5em 1em;
+    margin: 0.5em 1em;
+    border-radius: 3px;
+    font-family: 'Roboto Slab', 'serif';
+    font-size: 0.95em;
+    font-weight: 300;
+	
+}
+span.error, span.confirmation {
+	display: block;
+	font-size: 0.9em;
+	margin-top: 5px;
+}
+
+label.error {
+	color:#D92525
+}
+
+label.confirmation {
+	color:#388e3c
+}
+
+#termsError {
+    display: inline-block;
+    margin-left: 1em;
+    color: red;
+    font-size: 0.95em;
+    vertical-align: middle;
+}
+
+#termsConfirmation {
+    display: inline-block;
+    margin-left: 1em;
+    color: green;
+    font-size: 0.95em;
+    vertical-align: middle;
+}
+
+
+/* MEDIA QUERIES */
+
+/* iPad screens */
+@media (max-width: 900px) {
+    #wrapper,
+    #contact-main,
+    #music-main,
+    #about-main,
+    #tuition-main {
+        max-width: 100%;
+        padding: 1em;
+    }
+
+    #music-main {
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+            "title"
+            "paragraph"
+            "music-type-1"
+            "music-type-2"
+            "music-type-3"
+            "original-music";
+    }
+
+    .original-music {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "title"
+            "original-music-1"
+            "original-music-2";
+    }
+
+    #about-main {
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+            "title"
+            "image"
+            "text";
+        gap: 1em;
+    }
+
+    #tuition-main {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "title"
+            "image"
+            "info"
+            "testimonial";
+        gap: 1em;
+    }
+
+    #contactForm {
+        max-width: 100%;
+        padding: 1em;
+    }
+}
+
+
+/* Phone screens */
+@media (max-width: 600px) {
+
+    #home-nav ul {
+        flex-direction: column;
+        gap: 1em;
+        align-items: center;
+        margin: 0;
+        padding: 0;
+    }
+
+    #home-nav li {
+        margin: 0;
+        width: 100%;
+        text-align: center;
+    }
+
+    #home-nav a {
+        display: block;
+        width: 100%;
+        padding: 1em 0;
+        font-size: 1.5em;
+    }
+
+    .top-nav ul {
+        flex-direction: row;
+        gap: 0.5em;
+        justify-content: center;
+        align-items: center;
+        margin: 0;
+        padding:0;
+    }
+
+    .top-nav li {
+        margin: 0;
+        width: auto;
+        text-align: center;
+    }
+
+    .top-nav a {
+        display: inline-block;
+        padding: 0.5em 0.8em;
+        font-size: 1em;
+    }
+
+    h1, h2 {
+        font-size: 2em;
+    }
+
+    img {
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    #main-home h1,
+    #main-home h2 {
+        font-size: 2em;
+    }
+
+    #contactForm,
+    #music-main article,
+    #about-main,
+    #tuition-main {
+        padding: 0.5em;
+        border-radius: 5px;
+    }
+
+    #contactForm input[type="text"],
+    #contactForm input[type="email"],
+    #contactForm textarea,
+    #contactForm input[type="submit"],
+    #contactForm button,
+    #contactForm select {
+        font-size: 1em;
+        padding: 0.7em;
+    }
+
+    footer {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1em;
+        padding: 1em 0;
+    }
+
+    footer nav {
+        order: 1;
+        width: 100%;
+        text-align: center;
+        margin: 0;
+        line-height: 2em;
+    }
+
+    .footer-socials {
+        order: 2;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 2em;
+        margin: 0;
+        padding: 0;
+        width: 100%;
+    }
+
+    footer p {
+        order: 3;
+        width: 100%;
+        text-align: center;
+        margin: 0.5em 0 0 0;
+    }
+}
